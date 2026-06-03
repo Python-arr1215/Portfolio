@@ -15,7 +15,22 @@
     <title>002</title>
     <link href="static/main.3f6952e4.css" rel="stylesheet"></head>
 </head>
-<body>
+<body style="
+    background-image:
+      linear-gradient(
+        rgba(255,255,255,0.75),
+        rgba(255,255,255,0.75)
+      ),
+      url('static/assets/images/work02-hover.jpg');
+
+    background-size: cover;
+
+    background-position: center;
+
+    background-repeat: no-repeat;
+
+    background-attachment: fixed;
+  ">
 <div id="site-border-left"></div>
 <div id="site-border-right"></div>
 <div id="site-border-top"></div>
@@ -52,7 +67,107 @@
   </nav>
 </header>
 
-    <h1 style="display: flex; justify-content: center; align-items: center; min-height: 100vh; margin: 0;">後ほど</h1>
+<div class="section-container">
+  <div class="container">
+
+    <div class="row">
+      <div class="col-xs-12">
+
+        <div class="template-example">
+            <h1 class="h2" style="margin-bottom: 30px;">
+              002 : Task Manager
+            </h1>
+
+            <p style="font-size: 20px;">
+              Flask と SQLite を用いて開発したタスク管理 Web アプリケーション。
+            </p>
+
+            <p style="font-size: 20px;">
+              ユーザー認証機能を備え、ユーザーごとにタスクを管理できます。
+              タスクの追加・削除・カテゴリ分け（Main / Sub）・時間設定機能を実装しています。
+            </p>
+
+            <br>
+
+            <p style="font-size: 20px;">
+              主な機能:
+            </p>
+
+            <ul style="font-size: 15px;">
+              <li>ユーザー登録</li>
+              <li>ログイン / ログアウト</li>
+              <li>タスク追加</li>
+              <li>タスク削除</li>
+              <li>Main / Sub カテゴリ管理</li>
+              <li>タスク時間設定</li>
+              <li>レスポンシブデザイン対応</li>
+            </ul>
+
+            <br>
+
+            <p style="font-size: 20px;">
+              Built with:
+            </p>
+
+            <ul style="font-size: 15px;">
+              <li>Python</li>
+              <li>Flask</li>
+              <li>SQLite3</li>
+              <li>HTML / CSS</li>
+              <li>JavaScript</li>
+              <li>Gunicorn</li>
+              <li>Render</li>
+            </ul>
+
+            <br>
+
+            <p style="font-size: 20px;">
+              学んだこと:
+            </p>
+
+            <ul style="font-size: 15px;">
+              <li>Flask による Web アプリケーション開発</li>
+              <li>SQLite を利用したデータ管理</li>
+              <li>CRUD 処理の実装</li>
+              <li>セッションを用いたログイン認証</li>
+              <li>レスポンシブ UI の設計</li>
+            </ul>
+
+            <br>
+
+            <p style="font-size: 20px;">
+              Task Manager URL:
+            </p>
+
+            <p style="font-size: 15px;">
+              <a
+                href="https://crud-taskmanager.onrender.com/"
+                target="_blank"
+              >
+                Task Manager Webアプリ<br>
+              </a>
+                ユーザーname: arr<br>
+                パスワード: arrarr<br>
+                以上のユーザーname & パスワード でログイン可能 ↑
+            </p>
+
+            <br>
+
+            <a
+              href="https://github.com/Python-arr1215/CRUD_TaskManager"
+              target="_blank"
+              class="btn btn-primary"
+              style="font-size: 15px;"
+            >
+              GitHub
+            </a>
+        </div>
+
+      </div>
+    </div>
+
+  </div>
+</div>
 
 <footer class="footer-container text-center">
   <div class="container">
